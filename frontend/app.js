@@ -1,5 +1,5 @@
 // API Configuration
-const API_URL = 'http://api/tasks';
+const API_URL = '/api/tasks';
 
 // State Management
 let tasks = [];
